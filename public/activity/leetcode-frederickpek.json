@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T05:09:02.636Z",
+  "fetchedAt": "2026-11-29T04:08:14.561Z",
   "username": "frederickpek",
   "totalLastYear": 178,
   "solved": {
@@ -9,41 +9,6 @@
     "total": 439
   },
   "calendar": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1861,6 +1826,41 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-05",
       "count": 0,
       "level": 0
     }
