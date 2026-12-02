@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-01T12:32:06.395Z",
+  "fetchedAt": "2026-12-02T18:44:29.936Z",
   "username": "frederickpek",
   "totalLastYear": 178,
   "solved": {
-    "easy": 156,
-    "medium": 244,
+    "easy": 155,
+    "medium": 245,
     "hard": 39,
     "total": 439
   },
