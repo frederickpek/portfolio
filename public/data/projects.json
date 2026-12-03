@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T18:44:29.572Z",
+  "fetchedAt": "2026-12-03T22:28:20.006Z",
   "projects": [
     {
       "slug": "frederickpek/trueshot",
@@ -13,7 +13,7 @@
         "data-visualization",
         "probability-statistics"
       ],
-      "pushedAt": "2026-12-02T13:29:53Z",
+      "pushedAt": "2026-12-03T17:46:16Z",
       "createdAt": "2026-08-01T15:36:57Z",
       "isFork": false,
       "featured": false,
