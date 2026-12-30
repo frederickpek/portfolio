@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-29T05:03:28.648Z",
+  "fetchedAt": "2026-12-30T03:52:54.644Z",
   "username": "frederickpek",
-  "totalLastYear": 185,
+  "totalLastYear": 182,
   "solved": {
     "easy": 156,
     "medium": 246,
@@ -21,8 +21,8 @@
     },
     {
       "date": "2025-12-30",
-      "count": 3,
-      "level": 2
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2025-12-31",
